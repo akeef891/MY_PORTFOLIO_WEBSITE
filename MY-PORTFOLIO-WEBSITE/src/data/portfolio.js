@@ -1,3 +1,4 @@
+import lifeGuardianImage from "../assets/life-guardian-dashboard.png";
 import taskQuestImage from "../assets/taskquest-dashboard.png";
 import internDashboardImage from "../assets/intern-dashboard.png";
 
@@ -19,10 +20,10 @@ export const personal = {
   resumeUrl: "/Mohammed_Akeef_Frontend_Resume.pdf",
   headline: "I build clean, responsive web interfaces — one project at a time.",
   intro:
-    "I'm a first-year BCA student at Arignar Anna College, Krishnagiri, learning frontend development through real projects. I enjoy turning ideas into polished UIs with React, TypeScript, and Tailwind — and I'm actively looking for internships to grow alongside a team.",
+    "I'm a second-year BCA student at Arignar Anna College and a Frontend Developer building production-ready applications like my flagship project, Life Guardian. Skilled in React, Next.js, TypeScript, and Firebase, I'm passionate about modern UI engineering and actively seeking frontend internships to learn and contribute to a team.",
   stats: [
-    { value: "2", label: "Production apps" },
-    { value: "BCA", label: "Year 1 student" },
+    { value: "3", label: "Production apps" },
+    { value: "BCA", label: "Year 2 student" },
     { value: "2026", label: "Open to intern" },
   ],
 };
@@ -32,34 +33,38 @@ export const about = {
   description:
     "A motivated student who learns by building — not just by watching tutorials.",
   intro:
-    "I'm Mohammed Akeef K, a first-year BCA student at Arignar Anna College, Krishnagiri. I build for the web because I like seeing ideas take shape in the browser — from small experiments to full projects like this portfolio.",
+    "I'm Mohammed Akeef K, a second-year BCA student at Arignar Anna College and a passionate Frontend Developer. I focus on building production-ready applications to solve real-world problems. For me, frontend development is about combining engineering with UI/UX design—and I believe the best way to master this is by building.",
   journey:
-    "Most of what I know comes from doing: breaking problems down, reading docs when I'm stuck, and refining layouts until they feel right on mobile and desktop. I care about clear typography, calm spacing, and interfaces that are easy to use.",
+    "My journey started with the fundamentals of HTML, CSS, and JavaScript. As I wanted to build more complex applications, I expanded my stack to React, Next.js, TypeScript, Tailwind CSS, Firebase, and Git/GitHub. I've built projects like TaskQuest, Intern Dashboard, and my flagship emergency response app, Life Guardian. Each project taught me how to handle real-world challenges, manage deployment, and continuously improve my code.",
   closing:
-    "Still early in my path — serious about growing. Open to internships and teams that value curiosity and clean frontend work.",
+    "I am actively applying for frontend developer internships where I can contribute to production environments while constantly improving my skills under mentorship.",
   focus: [
     "Frontend Development",
     "React",
+    "Next.js",
     "TypeScript",
     "Tailwind CSS",
+    "Firebase",
     "Responsive UI",
+    "Accessibility",
+    "Performance",
   ],
   quickStats: [
-    { value: "2", label: "Shipped apps" },
-    { value: "React", label: "+ TypeScript" },
-    { value: "Frontend", label: "Focused" },
-    { value: "UI", label: "Responsive enthusiast" },
+    { value: "3", label: "Production Apps" },
+    { value: "BCA", label: "Year 2 Student" },
+    { value: "Role", label: "Frontend Developer" },
+    { value: "UI", label: "Responsive UI Enthusiast" },
   ],
   miniHighlights: [
-    { label: "Approach", value: "Learn by building" },
-    { label: "Status", value: "Open to intern · 2026" },
+    { label: "Approach", value: "Learn by Building" },
+    { label: "Status", value: "Open to Frontend Internship" },
   ],
   highlights: [
     {
       id: "education",
       label: "Education",
       title: "Bachelor of Computer Applications (BCA)",
-      subtitle: "First-year student · Arignar Anna College",
+      subtitle: "Second-year student · Arignar Anna College",
       body: "Focused on frontend development, modern UI engineering, and building responsive web applications with React, Tailwind CSS, JavaScript, and TypeScript.",
       bodySecondary:
         "Actively building real-world projects and improving performance optimization, accessibility, and component-driven architecture skills.",
@@ -126,6 +131,36 @@ export const skills = {
 };
 
 export const projects = [
+  {
+    id: "life-guardian",
+    title: "Life Guardian",
+    description:
+      "Life Guardian is a production-ready emergency response Progressive Web Application built to help users stay prepared during emergencies.",
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Firebase",
+      "Clerk",
+      "Google Maps",
+      "Prisma",
+      "PWA",
+      "Vercel",
+    ],
+    features: [
+      "SOS Emergency Alerts & Contacts",
+      "QR Medical Profile & Safety Check-in",
+      "Google Maps & Nearby Services",
+      "Offline Support & PWA Installation",
+    ],
+    liveUrl: "https://life-guardian.vercel.app",
+    githubUrl: "https://github.com/akeef891/Life-Guardian",
+    highlight: true,
+    image: lifeGuardianImage,
+    accent: "from-rose-950/90 via-[#0c0808] to-red-950/70",
+    preview: "life-guardian",
+  },
   {
     id: "task-quest",
     title: "Task Quest",
