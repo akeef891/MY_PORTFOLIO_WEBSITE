@@ -1,7 +1,7 @@
 {
-  "name": "Mohammed Akeef K — Frontend Developer Portfolio",
+  "name": "Mohammed Akeef K — Full-Stack Developer Portfolio",
   "short_name": "Akeef Portfolio",
-  "description": "Frontend developer portfolio showcasing React, TypeScript, Tailwind CSS, and production projects.",
+  "description": "Full-stack developer portfolio showcasing React, TypeScript, Tailwind CSS, backend integrations, and production projects.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#050506",

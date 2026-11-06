@@ -5,16 +5,16 @@ import { DEFAULT_SITE_URL } from "../../site.config.js";
 export const siteUrl = (import.meta.env.VITE_SITE_URL || DEFAULT_SITE_URL).replace(/\/$/, "");
 
 export const siteMeta = {
-  title: "Mohammed Akeef K | Frontend Developer Portfolio",
-  shortTitle: "Mohammed Akeef K — Frontend Developer",
+  title: "Mohammed Akeef K | Full-Stack Developer Portfolio",
+  shortTitle: "Mohammed Akeef K — Full-Stack Developer",
   description:
-    "Mohammed Akeef K is a frontend developer and BCA student from Tamil Nadu, India. React, TypeScript, and Tailwind portfolio with production apps, GitHub projects, and internship availability.",
+    "Explore Mohammed Akeef K's portfolio, featuring full-stack web development projects, modern frontend technologies, backend integrations and real-world application development.",
   keywords: [
     "Mohammed Akeef K",
     "Mohammed Akeef",
-    "Akeef frontend developer",
+    "Akeef full-stack developer",
     "Mohammed Akeef portfolio",
-    "frontend developer Tamil Nadu",
+    "full-stack developer Tamil Nadu",
     "React developer portfolio",
     "TypeScript developer",
     "Tailwind CSS portfolio",

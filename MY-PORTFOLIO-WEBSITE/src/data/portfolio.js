@@ -4,7 +4,7 @@ import internDashboardImage from "../assets/intern-dashboard.png";
 
 export const personal = {
   name: "Mohammed Akeef K",
-  role: "Frontend Developer",
+  role: "Full-Stack Developer",
   subtitle: "BCA Student",
   college: "Arignar Anna College, Krishnagiri",
   location: "Tamil Nadu, India",
@@ -18,9 +18,9 @@ export const personal = {
   instagram: "https://www.instagram.com/md_akeef786/",
   instagramHandle: "md_akeef786",
   resumeUrl: "/Mohammed_Akeef_Frontend_Resume.pdf",
-  headline: "I build clean, responsive web interfaces — one project at a time.",
+  headline: "I build modern, responsive web applications — frontend to backend.",
   intro:
-    "I'm a second-year BCA student at Arignar Anna College and a Frontend Developer building production-ready applications like my flagship project, Life Guardian. Skilled in React, Next.js, TypeScript, and Firebase, I'm passionate about modern UI engineering and actively seeking frontend internships to learn and contribute to a team.",
+    "I'm a second-year BCA student at Arignar Anna College and a Full-Stack Developer building modern, responsive web applications with frontend and backend technologies. Projects like Life Guardian combine user interfaces with authentication, data, and application logic. I'm learning by building and open to internships where I can contribute to a team.",
   stats: [
     { value: "3", label: "Production apps" },
     { value: "BCA", label: "Year 2 student" },
@@ -29,17 +29,17 @@ export const personal = {
 };
 
 export const about = {
-  title: "Learning the craft of frontend development",
+  title: "Learning the craft of full-stack development",
   description:
     "A motivated student who learns by building — not just by watching tutorials.",
   intro:
-    "I'm Mohammed Akeef K, a second-year BCA student at Arignar Anna College and a passionate Frontend Developer. I focus on building production-ready applications to solve real-world problems. For me, frontend development is about combining engineering with UI/UX design—and I believe the best way to master this is by building.",
+    "I'm Mohammed Akeef K, a second-year BCA student at Arignar Anna College and a Full-Stack Developer passionate about building modern web applications that solve real-world problems.",
   journey:
-    "My journey started with the fundamentals of HTML, CSS, and JavaScript. As I wanted to build more complex applications, I expanded my stack to React, Next.js, TypeScript, Tailwind CSS, Firebase, and Git/GitHub. I've built projects like TaskQuest, Intern Dashboard, and my flagship emergency response app, Life Guardian. Each project taught me how to handle real-world challenges, manage deployment, and continuously improve my code.",
+    "My development journey began with frontend development, where I learned to create responsive, user-friendly interfaces. Over time I expanded into backend work — authentication, databases, APIs, and application logic — using React, Next.js, TypeScript, Tailwind CSS, Firebase, and Git/GitHub. I enjoy working across the full process: designing the experience, implementing backend functionality, and connecting it into a working application. Projects like TaskQuest, Intern Dashboard, and Life Guardian taught me how to handle real-world challenges, manage deployment, and keep improving my code.",
   closing:
-    "I am actively applying for frontend developer internships where I can contribute to production environments while constantly improving my skills under mentorship.",
+    "I am continuously learning, experimenting with new technologies, and building practical projects to strengthen my understanding of software engineering. I'm open to internships where I can contribute, learn from a team, and keep growing.",
   focus: [
-    "Frontend Development",
+    "Full-Stack Development",
     "React",
     "Next.js",
     "TypeScript",
@@ -52,12 +52,12 @@ export const about = {
   quickStats: [
     { value: "3", label: "Production Apps" },
     { value: "BCA", label: "Year 2 Student" },
-    { value: "Role", label: "Frontend Developer" },
+    { value: "Role", label: "Full-Stack Developer" },
     { value: "UI", label: "Responsive UI Enthusiast" },
   ],
   miniHighlights: [
     { label: "Approach", value: "Learn by Building" },
-    { label: "Status", value: "Open to Frontend Internship" },
+    { label: "Status", value: "Open to Internship" },
   ],
   highlights: [
     {
@@ -65,11 +65,11 @@ export const about = {
       label: "Education",
       title: "Bachelor of Computer Applications (BCA)",
       subtitle: "Second-year student · Arignar Anna College",
-      body: "Focused on frontend development, modern UI engineering, and building responsive web applications with React, Tailwind CSS, JavaScript, and TypeScript.",
+      body: "Focused on full-stack web development — building responsive interfaces and connecting them with authentication, APIs, and application logic using React, Tailwind CSS, JavaScript, and TypeScript.",
       bodySecondary:
-        "Actively building real-world projects and improving performance optimization, accessibility, and component-driven architecture skills.",
+        "Actively building real-world projects and improving skills across UI, backend integrations, and component-driven architecture.",
       tags: ["React", "TypeScript", "Tailwind CSS", "JavaScript"],
-      footer: "Working toward a frontend developer role through internships and steady project work.",
+      footer: "Working toward a full-stack developer role through internships and steady project work.",
     },
     {
       id: "college",
@@ -86,7 +86,7 @@ export const about = {
       label: "Location",
       title: "Based in Krishnagiri",
       subtitle: "Tamil Nadu, India",
-      body: "Open to remote internships, frontend developer opportunities, and collaborative projects.",
+      body: "Open to remote internships, full-stack developer opportunities, and collaborative projects.",
       bodySecondary: null,
       tags: null,
       footer: null,
@@ -106,26 +106,20 @@ export const skills = {
         "CSS",
         "JavaScript",
         "React",
-        "TypeScript",
+        "Next.js",
         "Tailwind CSS",
         "Responsive Design",
       ],
     },
     {
-      category: "Tools & Workflow",
-      description: "How I build and ship projects",
-      items: ["Git & GitHub", "VS Code", "Firebase", "npm", "Vite"],
+      category: "Backend & Database",
+      description: "Auth, data, and application logic",
+      items: ["Firebase", "Prisma", "Authentication", "API Integration"],
     },
     {
-      category: "Practices",
-      description: "What I focus on while learning",
-      items: [
-        "Component structure",
-        "Mobile-first layout",
-        "Clean UI",
-        "Git basics",
-        "Debugging",
-      ],
+      category: "Tools & Workflow",
+      description: "How I build and ship projects",
+      items: ["TypeScript", "Git & GitHub", "VS Code", "npm", "Vite"],
     },
   ],
 };
@@ -135,7 +129,7 @@ export const projects = [
     id: "life-guardian",
     title: "Life Guardian",
     description:
-      "Life Guardian is a production-ready emergency response Progressive Web Application built to help users stay prepared during emergencies.",
+      "Life Guardian is a production-ready emergency response Progressive Web App that helps users stay prepared during emergencies. It combines a responsive frontend with authentication, database-backed profiles, and Google Maps integration for nearby services.",
     tags: [
       "Next.js",
       "React",
@@ -165,7 +159,7 @@ export const projects = [
     id: "task-quest",
     title: "Task Quest",
     description:
-      "Gamified productivity and task management application built with React, TypeScript, Tailwind CSS, and Firebase. Includes authentication, responsive UI, task organization, and modern frontend architecture.",
+      "Gamified productivity and task management application built with React, TypeScript, Tailwind CSS, and Firebase. Includes authentication, Firebase-backed task data, a responsive dashboard, and task organization.",
     tags: ["React", "TypeScript", "Tailwind CSS", "Firebase", "Framer Motion"],
     features: [
       "Firebase Authentication",
@@ -184,7 +178,7 @@ export const projects = [
     id: "intern-dashboard",
     title: "Intern Dashboard",
     description:
-      "Modern internship management dashboard with announcements, leaderboard, event tracking, admin panels, and responsive UI components built for internship workflow management.",
+      "Modern internship management dashboard with announcements, leaderboard, event tracking, and admin panels. Built as a responsive React application with Firebase supporting the internship workflow.",
     tags: ["React", "JavaScript", "Tailwind CSS", "Firebase"],
     features: [
       "Dashboard UI",
@@ -204,10 +198,10 @@ export const projects = [
 export const contact = {
   title: "Let's connect",
   description:
-    "Open to internships, project collaborations, or a quick conversation about frontend work.",
+    "Open to internships, project collaborations, or a quick conversation about web development.",
   ctaTitle: "Ready to connect?",
   ctaText:
-    "Whether you're hiring interns, need help on a small frontend task, or just want to say hello — my inbox is open.",
+    "Whether you're hiring interns, need help on a web project, or just want to say hello — my inbox is open.",
   firestoreCollection: "contactMessages",
 };
 
