@@ -1,3 +1,4 @@
+import smartQueueImage from "../assets/smart-queue-dashboard.png";
 import lifeGuardianImage from "../assets/life-guardian-dashboard.png";
 import taskQuestImage from "../assets/taskquest-dashboard.png";
 import internDashboardImage from "../assets/intern-dashboard.png";
@@ -125,6 +126,34 @@ export const skills = {
 };
 
 export const projects = [
+  {
+    id: "smart-queue",
+    title: "Smart Queue",
+    description:
+      "A full-stack, real-time queue management platform that helps businesses streamline customer flow through QR-based joining, live queue tracking, and dedicated Owner and Staff dashboards.",
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Prisma",
+      "PostgreSQL",
+      "Supabase",
+      "Clerk",
+    ],
+    features: [
+      "QR-Based Queue Joining",
+      "Real-Time Queue Tracking",
+      "Owner & Staff Dashboards",
+      "Business Queue Management",
+    ],
+    liveUrl: "https://get-smartqueue.vercel.app",
+    githubUrl: "https://github.com/akeef891/Smart-Queue",
+    highlight: true,
+    image: smartQueueImage,
+    accent: "from-sky-950/90 via-[#080b10] to-teal-950/70",
+    preview: "smart-queue",
+  },
   {
     id: "life-guardian",
     title: "Life Guardian",
