@@ -18,7 +18,7 @@ export const personal = {
   linkedin: "https://www.linkedin.com/in/mohammed-akeef-k-3241a1373/",
   instagram: "https://www.instagram.com/md_akeef786/",
   instagramHandle: "md_akeef786",
-  resumeUrl: "/Mohammed_Akeef_Frontend_Resume.pdf",
+  resumeUrl: "/Mohammed_Akeef_Full_Stack_Developer_Resume.pdf",
   headline: "I build modern, responsive web applications — frontend to backend.",
   intro:
     "I'm a second-year BCA student at Arignar Anna College and a Full-Stack Developer building modern, responsive web applications with frontend and backend technologies. Projects like Life Guardian combine user interfaces with authentication, data, and application logic. I'm learning by building and open to internships where I can contribute to a team.",

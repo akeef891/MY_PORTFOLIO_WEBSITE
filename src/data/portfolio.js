@@ -15,7 +15,7 @@ export const personal = {
   linkedin: "https://www.linkedin.com/in/mohammed-akeef-k-3241a1373/",
   instagram: "https://www.instagram.com/md_akeef786/",
   instagramHandle: "md_akeef786",
-  resumeUrl: "/Mohammed_Akeef_Frontend_Resume.pdf",
+  resumeUrl: "/Mohammed_Akeef_Full_Stack_Developer_Resume.pdf",
   headline: "I build clean, responsive web interfaces — one project at a time.",
   intro:
     "I'm a second-year BCA student at Arignar Anna College and a Frontend Developer building production-ready applications like my flagship project, Life Guardian. Skilled in React, Next.js, TypeScript, and Firebase, I'm passionate about modern UI engineering and actively seeking frontend internships to learn and contribute to a team.",
